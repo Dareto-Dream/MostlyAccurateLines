@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="white" />
+  <line x1="324" y1="123" x2="636" y2="337" stroke="rgb(0,0,0)" stroke-width="3" stroke-linecap="round" />
+  <line x1="277" y1="302" x2="29" y2="155" stroke="rgb(0,255,255)" stroke-width="3" stroke-linecap="round" />
+  <line x1="437" y1="348" x2="453" y2="364" stroke="rgb(0,255,255)" stroke-width="3" stroke-linecap="round" />
+  <line x1="518" y1="266" x2="525" y2="100" stroke="rgb(0,255,255)" stroke-width="3" stroke-linecap="round" />
+  <line x1="359" y1="240" x2="300" y2="328" stroke="rgb(0,255,255)" stroke-width="3" stroke-linecap="round" />
+  <line x1="228" y1="410" x2="408" y2="462" stroke="rgb(0,255,255)" stroke-width="3" stroke-linecap="round" />
+  <line x1="646" y1="371" x2="577" y2="335" stroke="rgb(0,255,255)" stroke-width="3" stroke-linecap="round" />
+  <line x1="372" y1="364" x2="362" y2="452" stroke="rgb(0,255,255)" stroke-width="3" stroke-linecap="round" />
+  <line x1="528" y1="403" x2="502" y2="270" stroke="rgb(0,255,255)" stroke-width="3" stroke-linecap="round" />
+  <line x1="368" y1="230" x2="326" y2="390" stroke="rgb(0,255,255)" stroke-width="3" stroke-linecap="round" />
+  <line x1="551" y1="384" x2="620" y2="309" stroke="rgb(0,255,255)" stroke-width="3" stroke-linecap="round" />
+  <line x1="450" y1="208" x2="372" y2="420" stroke="rgb(0,255,255)" stroke-width="3" stroke-linecap="round" />
+  <line x1="528" y1="504" x2="574" y2="292" stroke="rgb(0,255,255)" stroke-width="3" stroke-linecap="round" />
+  <line x1="512" y1="172" x2="333" y2="325" stroke="rgb(0,255,255)" stroke-width="3" stroke-linecap="round" />
+  <line x1="375" y1="413" x2="584" y2="361" stroke="rgb(0,255,255)" stroke-width="3" stroke-linecap="round" />
+</svg>
